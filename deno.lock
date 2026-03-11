@@ -1,0 +1,13 @@
+{
+  "version": "5",
+  "remote": {
+    "https://deno.land/x/mouri@2.0.0/mod.ts": "727e0f9e610275c6b6e6d2c4d4d760a9e0e5e8173420ebb7ad626b9ccfe42be3",
+    "https://deno.land/x/mouri@2.0.0/uri.ts": "abf24a54e397463359c9cb987596225765bbbeae5953a7553a5378e44d9057bd"
+  },
+  "workspace": {
+    "dependencies": [
+      "jsr:@std/assert@1",
+      "jsr:@std/path@*"
+    ]
+  }
+}
